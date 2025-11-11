@@ -1,0 +1,4 @@
+File in write mode ...
+Hi! I am Penguin. I am 1 yr. old
+This text is appended.
+Another line added in append mode.
